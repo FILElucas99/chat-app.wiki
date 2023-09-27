@@ -1,3 +1,4 @@
+**A troca de mensagens instantâneas é amplamente realizada por pessoas e empresas, permitindo uma troca rápida de conteúdo, desde textos, imagens, áudios, animações e vídeos. Assim, uma vasta possibilidades de comunicação é possível, tanto para um único contato, como para um grupo de pessoas.**
 
 # Domínio
 **Área de negócio:**  Tecnologia de mensagens instantâneas.
