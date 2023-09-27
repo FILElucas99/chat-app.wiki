@@ -6,6 +6,10 @@
 - Garante a integração harmoniosa entre as diferentes partes da aplicação.
 
 ## Maria Clara Pereira de Sousa
+**Analista de Teste e de Projeto**
+
+- Responsável por testar a aplicação e checar se as funcionalidades atuam como deveriam.
+- Elabora parte dos diagramas UML.
 
 ## Lucas Eduardo Mota
 **Desenvolvedor Front-end**
@@ -17,4 +21,4 @@
 **Analista de Projeto**
 
 - Atua no estudo do projeto, garantindo que todas as informações obtidas sejam registradas e estejam em um local de fácil consulta.
-- Define os requisitos do sistema e elabora os diagramas UML.
+- Define os requisitos do sistema e elabora parte dos diagramas UML.
