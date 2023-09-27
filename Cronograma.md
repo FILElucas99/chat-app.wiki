@@ -18,6 +18,8 @@ Implementação das funcionalidades:
 - Remoção de conta.
 
 ### Maria Clara Pereira de Sousa
+- Testa as funcionalidades relacionadas a criação, login, logout, edição e remoção de conta.
+- Elabora o Modelo de Domínio e Diagramas de Sequência.
 
 ### Lucas Eduardo Mota
 - Criação da interface de usuário geral
@@ -28,7 +30,6 @@ Construção e análise do projeto:
 - Glossário
 - Lista de Riscos
 - Casos de Uso
-- Modelo de Domínio e Diagramas de Sequência
 
 ## Marco III
 ### Francisco Lucas Farias da Silva
@@ -40,13 +41,14 @@ Implementação das funcionalidades:
 - Grupo de usuários.
 
 ### Maria Clara Pereira de Sousa
+- Testa as funcionalidades relacionadas a visualização, remoção, busca, envio e recebimento de mensagem.
+- Elabora os diagramas de Classes e Pacotes.
 
 ### Lucas Eduardo Mota
 - Criação da interface referente ao envio e recebimento de mensagem.
 
 ### Jarod Bezerra Lima
+Elaboração dos Diagramas:
 - Diagramas de Interação
-- Diagrama de Classes
-- Diagrama de Pacotes
 - Diagrama de Atividades
 - Diagrama de Máquina de Estados
