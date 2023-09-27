@@ -8,5 +8,9 @@
 ## Maria Clara Pereira de Sousa
 
 ## Lucas Eduardo Mota
+**Desenvolvedor Front-end**
+
+- Responsável por criar a interface de usuário (UI) da aplicação, garantindo uma experiência envolvente e amigável.
+- Colabora com a equipe de design para implementar elementos visuais e interativos.
 
 ## Jarod Bezerra Lima
