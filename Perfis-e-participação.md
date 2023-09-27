@@ -14,3 +14,7 @@
 - Colabora com a equipe de design para implementar elementos visuais e interativos.
 
 ## Jarod Bezerra Lima
+**Analista de Projeto**
+
+- Atua no estudo do projeto, garantindo que todas as informações obtidas sejam registradas e estejam em um local de fácil consulta.
+- Define os requisitos do sistema e elabora os diagramas UML.
