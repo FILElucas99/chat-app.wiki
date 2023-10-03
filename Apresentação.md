@@ -1,4 +1,4 @@
-# Equipe
+# EQUIPE
 ## Francisco Lucas Farias da Silva
 **Desenvolvedor Full Stack**
 
@@ -22,3 +22,9 @@
 
 - Atua no estudo do projeto, garantindo que todas as informações obtidas sejam registradas e estejam em um local de fácil consulta.
 - Define os requisitos do sistema e elabora parte dos diagramas UML.
+
+# CLIENTES
+O campus da UFC de Crateús contatou a equipe para desenvolver um sistema de comunicação entre usuários.
+
+# USUÁRIOS
+Jovens, profissionais, famílias e grupos de amigos que desejam se comunicar à distância.
