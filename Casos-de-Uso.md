@@ -10,8 +10,6 @@
 ### Envio e recebimento de mensagem - CDU006
 
 # Casos de uso Informais
-### Visualização de mensagem - CDU007
-
 ### Grupo de usuários - CDU010
 Caso o usuário deseje conversar com mais de uma pessoa simultaneamente, ele pode criar um grupo de usuários onde um ou mais usuários serão administradores do grupo e poderão adicionar ou remover outros usuários do grupo.
 
@@ -21,12 +19,13 @@ Caso o usuário deseje conversar com mais de uma pessoa simultaneamente, ele pod
 * O sistema exibe uma mensagem de confirmação para garantir que o usuário deseja sair.
 * Após a confirmação, o sistema encerra a sessão do usuário.
 * Após o logout bem-sucedido, o sistema pode redirecionar o usuário para a página inicial ou outra página apropriada.
-
+### Visualização de mensagem - CDU007
+* Mensagem é vista pelo usuário.
+* Sistema marca mensagem como vista.
 ### Remoção de mensagem - CDU008
 * Selecionasse a mensagem.
 * Sistema exibe a opção de excluir.
 * A mensagem é excluída.
-
 ### Busca por mensagem - CDU009
 * A funcionalidade de busca é acessada.
 * Digita-se palavras-chave ou frases para que sejam localizadas.
