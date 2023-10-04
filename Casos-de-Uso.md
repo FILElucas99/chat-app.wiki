@@ -10,15 +10,15 @@
 ### Envio e recebimento de mensagem - CDU006
 
 # Casos de uso Informais
+### Logout - CDU003
+* Usuário opta por encerrar sua sessão ativa no sistema.
+* Sistema exibe uma mensagem de confirmação.
+* Após a confirmação, o sistema encerra a sessão do usuário. Caso contrário, fecha-se a mensagem de confirmação.
+* Após o logout bem-sucedido, o sistema pode redirecionar o usuário para a página inicial ou outra página apropriada.
 ### Grupo de usuários - CDU010
 Caso o usuário deseje conversar com mais de uma pessoa simultaneamente, ele pode criar um grupo de usuários onde um ou mais usuários serão administradores do grupo e poderão adicionar ou remover outros usuários do grupo.
 
 # Casos de uso Resumidos
-### Logout - CDU003
-* O usuário opta por encerrar sua sessão ativa no sistema.
-* O sistema exibe uma mensagem de confirmação para garantir que o usuário deseja sair.
-* Após a confirmação, o sistema encerra a sessão do usuário.
-* Após o logout bem-sucedido, o sistema pode redirecionar o usuário para a página inicial ou outra página apropriada.
 ### Visualização de mensagem - CDU007
 * Mensagem é vista pelo usuário.
 * Sistema marca mensagem como vista.
