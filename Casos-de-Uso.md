@@ -1,15 +1,32 @@
 # Casos de uso Completos
-### Criação de conta - CDU001
-
 ### Login - CDU002
+> **Pré-requisito:** Ter uma conta no sistema
+> **Ator principal:** Usuário
+> **Interessados:**
+> > Usuário deseja utilizar as funcionalidades da aplicação
+> **Fluxo Principal:**
+> > Usuário informa seu e-mail e sua senha
+> > Sistema verifica se o e-mail existe no sistema
+> > Sistema verifica se a senha informada é a mesma senha vinculada aquele e-mail
+> > Sistema permite o acesso do usuário a sua conta
+> **Fluxo Alternativo:**
+> > E-mail não existe no sistema
+> > > Sistema pede para que o usuário informe um e-mail ou senha válidos
+> > Senha informada não está vinculada ao e-mail informado
+> > > Sistema pede para que o usuário informe um e-mail ou senha válidos
 
 ### Edição de conta - CDU004
 
-### Remoção de conta - CDU005
+
 
 ### Envio e recebimento de mensagem - CDU006
 
 # Casos de uso Informais
+### Criação de conta - CDU001
+* Usuário informa seu nome, e-mail e sua senha.
+* Usuário confirma seu e-mail e sua senha.
+* Sistema verifica se o e-mail existe no sistema. Caso exista, informa ao usuário que já há uma conta vinculada aquele e-mail. Caso não exista, prossegue para o próximo passo.
+* Sistema cria a conta do usuário e o redireciona a página de Login.
 ### Logout - CDU003
 * Usuário opta por encerrar sua sessão ativa no sistema.
 * Sistema exibe uma mensagem de confirmação.
@@ -19,11 +36,15 @@
 Caso o usuário deseje conversar com mais de uma pessoa simultaneamente, ele pode criar um grupo de usuários onde um ou mais usuários serão administradores do grupo e poderão adicionar ou remover outros usuários do grupo.
 
 # Casos de uso Resumidos
+### Remoção de conta - CDU005
+* Usuário acessa a opção "Excluir conta".
+* Sistema abre uma janela e pede para que o usuário informe seu e-mail e senha.
+* Sistema exclui a conta do usuário.
 ### Visualização de mensagem - CDU007
 * Mensagem é vista pelo usuário.
 * Sistema marca mensagem como vista.
 ### Remoção de mensagem - CDU008
-* Selecionasse a mensagem.
+* Mensagem é selecionada.
 * Sistema exibe a opção de excluir.
 * A mensagem é excluída.
 ### Busca por mensagem - CDU009
