@@ -1,19 +1,19 @@
 # Casos de uso Completos
 ### Login - CDU002
 * **Pré-requisito:** Ter uma conta no sistema
-* **Ator principal:** Usuário
-* **Interessados:**
+* * *Ator principal:** Usuário
+* * *Interessados:**
 * * Usuário deseja utilizar as funcionalidades da aplicação
-* **Fluxo Principal:**
+* * *Fluxo Principal:**
 * * Usuário informa seu e-mail e sua senha
-> > Sistema verifica se o e-mail existe no sistema
-> > Sistema verifica se a senha informada é a mesma senha vinculada aquele e-mail
-> > Sistema permite o acesso do usuário a sua conta
-> **Fluxo Alternativo:**
-> > E-mail não existe no sistema
-> > > Sistema pede para que o usuário informe um e-mail ou senha válidos
-> > Senha informada não está vinculada ao e-mail informado
-> > > Sistema pede para que o usuário informe um e-mail ou senha válidos
+* * Sistema verifica se o e-mail existe no sistema
+* * Sistema verifica se a senha informada é a mesma senha vinculada aquele e-mail
+* * Sistema permite o acesso do usuário a sua conta
+* **Fluxo Alternativo:**
+* * E-mail não existe no sistema
+* * * Sistema pede para que o usuário informe um e-mail ou senha válidos
+* * Senha informada não está vinculada ao e-mail informado
+* * * Sistema pede para que o usuário informe um e-mail ou senha válidos
 
 ### Edição de conta - CDU004
 
