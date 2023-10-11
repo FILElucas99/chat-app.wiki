@@ -16,8 +16,17 @@
 * * * Sistema pede para que o usuário informe um e-mail ou senha válidos
 
 ### Edição de conta - CDU004
-
-
+* **Pré-requisito:** Ter uma conta no sistema
+* **Ator principal:** Usuário
+* **Interessados:**
+* * Usuário deseja fazer modificações na sua conta
+* **Fluxo Principal:**
+* * Usuário acessa a funcionalidade de Edição de conta
+* * Usuário informa novo nome para conta
+* * Usuário informa novo e-mail para conta
+* * Usuário informa nova senha para conta
+* * Sistema exige que o usuário informe seu e-mail e senha atual para confirmação
+* * Sistema realiza as modificações
 
 ### Envio e recebimento de mensagem - CDU006
 
