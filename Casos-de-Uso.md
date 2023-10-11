@@ -29,6 +29,27 @@
 * * Sistema realiza as modificações
 
 ### Envio e recebimento de mensagem - CDU006
+* **Pré-requisito:** Ter uma conta no sistema
+* **Ator principal:** Remetente e Destinatário
+* **Interessados:**
+* * Usuário deseja enviar uma mensagem para outro usuário
+* * Usuário deseja receber uma mensagem de outro usuário
+* **Fluxo Principal:**
+* * Usuário seleciona um contato ou grupo
+* * Remetente escreve e envia a mensagem
+* * Sistema envia a mensagem até o destinatário
+* * Sistema confirma o envio para o remetente da mensagem e notifica o destinatário de uma nova mensagem
+* * Destinatário visualiza a mensagem
+* * Sistema confirma a visualização da mensagem para o remetente
+* **Fluxo Alternativo:**
+* 1. Remetente está sem conexão
+* * Sistema envia a mensagem quando tem acesso a internet
+* * Sistema confirma recebimento quando tem acesso a internet
+* * Sistema confirma visualização quando tem acesso a internet
+* 2. Destinatário está sem conexão
+* * Destinatário só recebe a mensagem quando tem acesso a internet
+* 3. Mensagem não pode ser exibida
+* * Sistema informa ao usuário que a mensagem não pode ser exibida
 
 # Casos de uso Informais
 ### Criação de conta - CDU001
@@ -55,7 +76,7 @@ Caso o usuário deseje conversar com mais de uma pessoa simultaneamente, ele pod
 ### Remoção de mensagem - CDU008
 * Mensagem é selecionada.
 * Sistema exibe a opção de excluir.
-* A mensagem é excluída.
+* A mensagem é excluída para remetente e destinatário.
 ### Busca por mensagem - CDU009
 * A funcionalidade de busca é acessada.
 * Digita-se palavras-chave ou frases para que sejam localizadas.
