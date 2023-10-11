@@ -43,13 +43,13 @@
 * * Sistema confirma a visualização da mensagem para o remetente
 * **Fluxo Alternativo:**
 * 1. Remetente está sem conexão
-* * Sistema envia a mensagem quando tem acesso a internet
-* * Sistema confirma recebimento quando tem acesso a internet
-* * Sistema confirma visualização quando tem acesso a internet
+* * * Sistema envia a mensagem quando tem acesso a internet
+* * * Sistema confirma recebimento quando tem acesso a internet
+* * * Sistema confirma visualização quando tem acesso a internet
 * 2. Destinatário está sem conexão
-* * Destinatário só recebe a mensagem quando tem acesso a internet
+* * * Destinatário só recebe a mensagem quando tem acesso a internet
 * 3. Mensagem não pode ser exibida
-* * Sistema informa ao usuário que a mensagem não pode ser exibida
+* * * Sistema informa ao usuário que a mensagem não pode ser exibida
 
 # Casos de uso Informais
 ### Criação de conta - CDU001
