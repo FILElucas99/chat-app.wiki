@@ -5,8 +5,11 @@
 * Falta de comprometimento dos membros da equipe
 
 ### Em relação ao negócio
-* ...
+* Preocupações de Privacidade e Segurança
+* Mudanças na Regulamentação
 
 ### Riscos Técnicos
 * Envio de arquivos maliciosos
+* Desempenho Inadequado
 * Queda dos servidores
+* Falhas de Segurança
