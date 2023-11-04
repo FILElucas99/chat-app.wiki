@@ -6,7 +6,7 @@
 - Garante a integração harmoniosa entre as diferentes partes da aplicação.
 
 ## Maria Clara Pereira de Sousa
-**Analista de Teste e de Projeto**
+**Analista de Teste**
 
 - Responsável por testar a aplicação e checar se as funcionalidades atuam como deveriam.
 - Elabora parte dos diagramas UML.
