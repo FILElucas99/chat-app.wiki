@@ -19,7 +19,6 @@ Implementação das funcionalidades:
 
 ### Maria Clara Pereira de Sousa
 - Testa as funcionalidades relacionadas a criação, login, logout, edição e remoção de conta.
-- Elabora o Modelo de Domínio e Diagramas de Sequência.
 
 ### Lucas Eduardo Mota
 - Criação da interface de usuário geral
@@ -42,13 +41,14 @@ Implementação das funcionalidades:
 
 ### Maria Clara Pereira de Sousa
 - Testa as funcionalidades relacionadas a visualização, remoção, busca, envio e recebimento de mensagem.
-- Elabora os diagramas de Classes e Pacotes.
 
 ### Lucas Eduardo Mota
 - Criação da interface referente ao envio e recebimento de mensagem.
 
 ### Jarod Bezerra Lima
 Elaboração dos Diagramas:
-- Diagramas de Interação
-- Diagrama de Atividades
+- Diagramas de Sequência
+- Diagramas de Casos de Uso
+- Diagramas de Classes
+- Diagramas de Pacotes
 - Diagrama de Máquina de Estados
