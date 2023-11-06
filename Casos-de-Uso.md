@@ -27,6 +27,9 @@
 * * Usuário informa nova senha para conta
 * * Sistema exige que o usuário informe seu e-mail e senha atual para confirmação
 * * Sistema realiza as modificações
+* **Fluxo Alternativo:**
+* 1. E-mail e senha atual informados não correspondem ao e-mail e senha atuais
+* * * Sistema pede para que o usuário informe seu e-mail e senha atuais
 
 ### Envio e recebimento de mensagem - CDU006
 * **Pré-requisito:** Ter uma conta no sistema
