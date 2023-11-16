@@ -1,1 +1,2 @@
-![Diagrama de Classes](https://github.com/FILElucas99/chat-app/assets/143278264/011ba1ed-7dc2-4f33-bcec-dcbb35931162)
+![Diagrama de Classes 2](https://github.com/FILElucas99/chat-app/assets/143278264/d7e994fe-603d-43ff-9a7e-acd51cbc9157)
+
