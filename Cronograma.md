@@ -26,7 +26,6 @@ Implementação das funcionalidades:
 ### Jarod Bezerra Lima
 Construção e análise do projeto:
 - Visão de Negócio
-- Glossário
 - Lista de Riscos
 - Casos de Uso
 
