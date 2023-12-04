@@ -1,6 +1,6 @@
 # Cronograma Geral
 Cronograma geral com as datas de início, entregas e fim do projeto.
-![image](https://github.com/FILElucas99/chat-app/assets/143278264/3f67a87d-548b-4f67-a1e9-b6a14677585e)
+![image](https://github.com/FILElucas99/chat-app/assets/143278264/20aaff64-ec55-433c-9b33-aac422dbb5c9)
 
 # Cronograma Específico
 Cronograma com atividades atribuídas a cada integrante e seus prazos propostos.
